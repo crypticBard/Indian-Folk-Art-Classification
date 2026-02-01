@@ -1,0 +1,10 @@
+tensorflow>=2.10.0
+numpy
+pandas
+opencv-python
+scikit-learn
+matplotlib
+seaborn
+tqdm
+ultralytics
+scikit-image

@@ -1,0 +1,20 @@
+# Ignore Datasets and Archives
+*.zip
+data/final_dataset/
+data/kalighat_paintings/
+data/kalighat_paintings_annotated/
+
+# Ignore Trained Models (Too large for GitHub)
+*.keras
+*.h5
+*.pt
+runs/
+
+# Ignore Jupyter Checkpoints & Cache
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Ignore OS files
+.DS_Store
